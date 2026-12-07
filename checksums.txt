@@ -1,0 +1,4 @@
+b1603c9f552f374b871b292381a4c00c8663096c5fe1b1552aad81280e59b1e0  aitop_0.3.0_darwin_amd64.tar.gz
+45f46794a371789abe9ac753edf2b985b1f5b688189b5d8107847cd0070faca2  aitop_0.3.0_darwin_arm64.tar.gz
+efb49d8da852e89200bb73b14cc2dff45ffe44e5e6a7c86da8285fcee21e2eed  aitop_0.3.0_linux_amd64.tar.gz
+33d2487bfe2f1904acb976184d0e8419d188bc3faf38046594d50d2ea845ecc8  aitop_0.3.0_linux_arm64.tar.gz
