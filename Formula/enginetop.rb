@@ -2,14 +2,14 @@
 class Enginetop < Formula
   desc "Monitor Everything. Optimize Intelligence."
   homepage "https://github.com/UdayabaskarG/enginetop"
-  version "0.3.1"
+  version "0.3.2"
 
   if Hardware::CPU.arm?
-    url "https://github.com/UdayabaskarG/enginetop/releases/download/v0.3.1/enginetop_0.3.1_darwin_arm64.tar.gz"
-    sha256 "79ba4673033e56847135371204ccebb5767d9670e8f4c4a47fb4ad2c297242e3"
+    url "https://github.com/UdayabaskarG/enginetop/releases/download/v0.3.2/enginetop_0.3.2_darwin_arm64.tar.gz"
+    sha256 "3dccdb934ee2b0e5753476bab7020f3d62254772d58fbc26e0bd9ee87651ee6f"
   else
-    url "https://github.com/UdayabaskarG/enginetop/releases/download/v0.3.1/enginetop_0.3.1_darwin_amd64.tar.gz"
-    sha256 "522f08380d454d437e7135f9f4ed4b7c8b637cd2f3afe76e017da5ab69880200"
+    url "https://github.com/UdayabaskarG/enginetop/releases/download/v0.3.2/enginetop_0.3.2_darwin_amd64.tar.gz"
+    sha256 "d662622d0a6f72e6f89ce5e99af74d09a4af405b3bc5b63e113fa3cdb008c385"
   end
 
   def install
@@ -17,6 +17,6 @@ class Enginetop < Formula
   end
 
   test do
-    assert_match "enginetop 0.3.1", shell_output("#{bin}/enginetop version")
+    assert_match "enginetop 0.3.2", shell_output("#{bin}/enginetop version")
   end
 end
